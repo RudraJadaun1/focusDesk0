@@ -1,8 +1,7 @@
 // FocusDesk 0.1.0 Launch Website Interactions
 (() => {
-  // Configurable release URL: defaults to bundled ./release/FocusDesk_0.1.0_x64-setup.exe
-  // When deploying to GitHub Pages + GitHub Releases, update RELEASE_DOWNLOAD_URL below.
-  const RELEASE_DOWNLOAD_URL = "https://github.com/RudraJadaun1/focusDesk0/releases/download/v0.2.8/FocusDesk_0.1.0_x64-setup.exe";
+
+  const RELEASE_DOWNLOAD_URL = "https://github.com/RudraJadaun1/focusDesk0/releases/download/v0.2.8/FocusDesk_0.2.8_x64-setup.exe";
   const INSTALLER_SHA256 = "dcb61c541be8478c99a342b2cde74ac75957ba7433ddac964fcf4475f24ef4f9";
 
   // Bind all download links to the configured installer URL
